@@ -1,0 +1,14 @@
+duckdb==2.0.1
+pyarrow==25.0.1
+pandas==2.2.3
+numpy==2.3.5
+pandera==0.37.1
+scikit-learn==1.8.0
+statsmodels==0.15.0
+networkx==3.7
+scipy==1.17.0
+lightgbm==4.7.0
+rank-bm25==0.2.2
+ruptures==1.1.10
+streamlit==1.69.0
+plotly==7.3.0

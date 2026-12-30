@@ -1,0 +1,9 @@
+raw/
+warehouse/
+.venv/
+*.log
+__pycache__/
+.env*
+.wrangler/
+models.json
+node_modules/

@@ -1,2 +1,55 @@
-# talentlens-intelligence
-Reproducible labour market analytics, skills intelligence, econometrics and workforce forecasting for Luxembourg and Europe.
+# TalentLens Intelligence
+**Luxembourg and Europe · Labour market research · December 2026 snapshot**
+
+[Interactive dashboard](https://talentlens-intelligence.savsc-assistant.workers.dev/) · [Research note](https://talentlens-intelligence.savsc-assistant.workers.dev/report.html) · [Provenance](manifest.json)
+
+Independent analysis by Mohammed El Mesbahi. No individual profiles, candidate scores, live tracking or hiring recommendations. The public site runs directly from exported aggregates on Cloudflare Workers Static Assets. **Streamlit is a separate local Python application**, not a hosted backend. The public site is English; source labels retain their original languages.
+
+## Key findings
+- November 2026: 5,961 open Emploi positions, 2,810 new positions and 20,433 available resident jobseekers. Monthly stocks are not flows.
+- “Work in teams” gained 2.38 percentage points of ad share H1 2025 to H1 2026 even as tagged ads fell from 3,325 to 2,866. The changing denominator matters.
+- Six one-step models × six targets × 24 test months. ETS won validation on all six but **not** test MAE on two. Vacancy stock MAE was 241 vs 351 for persistence. Do not extrapolate accuracy from one series.
+- TF-IDF ranked English ESCO aliases slightly better than the hybrid on NDCG@5 (0.682 vs 0.677). Weak separation in sector clustering does not support a definitive sector taxonomy.
+
+## Run the snapshot
+Python 3.12, Linux (libgomp for LightGBM). Use an isolated environment. Requirements pin direct dependencies only.
+~~~sh
+python -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+python tests.py
+python test_app.py
+streamlit run streamlit_app.py
+# OR static server
+python -m http.server 8796 --directory public --bind 127.0.0.1
+~~~
+For UI tests: install Playwright and Chromium, then run bash check.sh (set CHROME to the executable if needed). Browser checks exercise all 11 views, lookup, occupation, forecast, pay and download on 390 and 1400 pixel screens. CI checks the snapshot using the standard library and JS syntax. No timed refresh or unattended paid resources.
+
+## Rebuild research locally
+Run in a new directory from a clean checkout. Expect more than 500 MB of downloads, additional disk for DuckDB and several minutes of CPU work. No service keys.
+~~~sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python ingest.py
+python runmodels.py
+python export.py
+python tests.py
+python test_app.py
+~~~
+Raw is bronze, cleaned Parquet and occupation/skill facts are silver, DuckDB marts and public aggregate JSON are gold. Only aggregates belong in public. Downloaded files never belong in Git. ingest.py --refresh keeps older raw payloads by hash. Each input set creates a local warehouse/<digest> with a manifest; compare hashes with manifest.json before making snapshot claims. Eurostat, STATEC and ESCO live responses may change. ESCO uses the first 120 skills by raw frequency with successful URI-checked responses only (113 for this snapshot). Missing endpoints are not filled. Keep the original cache to reproduce the exact ESCO coverage. Refresh ESCO separately with python esco.py before ingestion. The static report and snapshot assertions are deliberately date-specific: review and update manually on a new vintage. Never publish warehouse or raw, including vacancy IDs.
+
+## Sources and interpretation
+- [ADEM](https://data.public.lu/fr/datasets/chiffres-cles-de-ladem/) CC0. Emploi only, June 2006–Nov 2026; neither Interim nor Mesure. Aggregate available resident jobseekers by month, map 28/29 February to common month end. Compare stock and inflow with sector breakdowns Jan 2014–Nov 2026: zero mismatch months. Skill extract Jan 2022–Jun 2026 is a **different population**. 1,355,544 records / 137,063 vacancy IDs. Exclude 15,822 null skill rows and 48,986 exact duplicate projections; keep missing-skill vacancies in share denominators. ROME occupations: ≥50 ads; top ten labels with ≥10 ads each. Pair mining: exact frequent pairs across top 100 skills, ≥300 co-occurrences, lift >1.4; Louvain weighted by lift, seed 4. Not a NACE-to-occupation crosswalk.
+- [STATEC DF_C1202](https://data.public.lu/fr/datasets/population-et-emploi-marche-du-travail-salaires/) CC0 catalogue, LUSTAT SDMX. 2005–2025 gross full-time annual mean EUR by economic activity and sex. Overlapping aggregates. No median, personal salary, adjusted pay-gap or real purchasing power inference.
+- [Eurostat une_rt_m](https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en) Jan 2015–Oct 2026, updated Dec 22. Total ages and sex, SA, PC_ACT. Extracted and transformed; [reuse policy](https://ec.europa.eu/eurostat/about-us/policies/copyright). The EU aggregate is not an average of the four countries. Only reported values are charted. Flags available from original JSON.
+- [European Commission ESCO](https://esco.ec.europa.eu/en/use-esco) preferred labels and concept IDs, retrieved Dec 30 via public API, adapted for search; EU reuse decision 2011/833/EU. EN, FR, DE, NL where available. Observed ADEM links are not official occupation mappings. No claim to full ESCO coverage. [Cedefop Skills-OVATE](https://www.cedefop.europa.eu/en/tools/skills-online-vacancies) was reviewed but not merged: separate online ad coverage and no validated reusable extract in this build. No synthetic substitutions.
+- Only the clearly labelled **Synthetic Product Analytics Lab** simulates events: 2,400 users, six cohorts, randomized A/B activation probabilities .56/.60, paid probability .25 conditional on activation, geometric attrition .13 and €10 per active week capped at eight weeks. Two-sided pooled z test. Not observed sales or CLV.
+
+## Scientific design and limitations
+See [research.py](research.py) for full parameters. Monthly expanding windows end strictly before each target. Validation origins predict Dec 2022–Nov 2024, test Dec 2024–Nov 2026. Fixed ranking criterion validation MAE. Last, lag-12, trailing 3, additive Holt-Winters (period 12), ARIMA(1,1,1), LightGBM (12 lags, 50 rounds, 7 leaves, seed 81). Final December forecast uses data through November. MASE scale uses pre-validation seasonal differences; forecast band uses validation absolute errors, clipped at zero. Selection and interval calibration share validation data. No guaranteed coverage or independent prospective validation. No skills forecasts due to short coverage. Sector forecast targets selected by full-period volume; absent sector months treated as zero, exploratory only.
+
+Annual percentage changes share overlapping periods: OLS HAC(12), 95% asymptotic confidence intervals, median regression and exclusion of 2020. Breaks are three fixed binary splits, not confirmed structural change. Cluster input: log1p monthly new positions standardised separately by sector, volume >500, PCA retaining 90% variance, four-group K-means/Ward/diagonal GMM, HDBSCAN min size 3 if valid. ARI uses 20 random 85% subsets conditional on the same PCA. Not population inference.
+
+ESCO evaluation uses one non-identical English alias per available skill (104 queries), one relevant URI, char 3–5 TF-IDF, BM25 and equal-weight sum with normalised BM25. Ties use URI order; scores ≤0 do not earn credit. The website search box filters labels, not neural search. No independent user judgements, dense retriever, validated hierarchical forecasts, full multilingual UI or public Python hosting. These remain extensions, not results.
+
+## Release
+Run tests before release. Deploy only public/ with the supplied wrangler.jsonc and a free Workers Static Assets project named talentlens-intelligence. Inspect diff, content, source licences, quotas and CSP first. Manual release gate; no deployment tokens in the repo. No database subscription required.
