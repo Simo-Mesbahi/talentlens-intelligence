@@ -1,0 +1,60 @@
+{
+  "columns": [
+    "series",
+    "MAE gain vs persistence",
+    "low95",
+    "high95",
+    "pinball10",
+    "pinball90"
+  ],
+  "rows": [
+    [
+      "Vacancies",
+      109.55,
+      29.29,
+      199.23,
+      51.97,
+      57.12
+    ],
+    [
+      "Jobseekers",
+      134.94,
+      24.03,
+      235.68,
+      49.2,
+      84.59
+    ],
+    [
+      "New positions",
+      138.5,
+      37.47,
+      223.3,
+      49.52,
+      54.5
+    ],
+    [
+      "M - ACTIVITÉS SPÉCIALISÉES, SCIENTIFIQUES ET TECHNIQUES",
+      17.27,
+      4.03,
+      29.99,
+      14.19,
+      15.5
+    ],
+    [
+      "K - ACTIVITÉS FINANCIÈRES ET D'ASSURANCE",
+      17.26,
+      5.41,
+      29.32,
+      6.79,
+      7.48
+    ],
+    [
+      "Q - SANTÉ HUMAINE ET ACTION SOCIALE",
+      11.67,
+      -1.21,
+      25.68,
+      9.07,
+      10.75
+    ]
+  ]
+}
