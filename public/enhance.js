@@ -41,7 +41,7 @@ function enhance(){
  let alias=d.esco.find(r=>r.slice(1).some(x=>x.toLowerCase()===q));
  if(q&&alias){let i=d.atlas.findIndex(r=>r[0]===alias[0].split('/').at(-1));if(i>=0)seed=i}
  const result=(n)=>{
- let r=d.atlas[n];return '<p><a href="https://data.europa.eu/esco/skill/'+E(r[0])+'">'+E(r[1])+'</a> · '+(r[2]===null?'fewer than 10':N(r[2]))+' ads</p>'+r[3].map(([k,v])=>'<button data-node="'+k+'">'+E(d.atlas[k][1])+' · '+v.toFixed(2)+'</button>').join('')
+ let r=d.atlas[n];return '<p><a href="https://data.europa.eu/esco/skill/'+E(r[0])+'">'+E(r[1])+'</a> · '+(r[2]===null?translate('fewer than 10'):N(r[2]))+' '+translate('ads')+'</p>'+r[3].map(([k,v])=>'<button data-node="'+k+'">'+E(d.atlas[k][1])+' · '+N(+v.toFixed(2))+'</button>').join('')
  };
  const a=d.semantic;
  area.insertAdjacentHTML('afterbegin',panel('Semantic neighbours · 4,112 concepts','<p>Find an English skill by name, then follow its five closest MiniLM neighbours. Cosine similarity is not evidence of joint demand.</p><div id="near">'+(q&&!terms.length&&!alias?'No matching English label. See ESCO translations below.':result(seed))+'</div>')+panel('Retrieval study · 4,112 English skill labels',objtable(a.metrics,'Method')+'<p>'+a.queries+' English aliases from frequent skills; one positive URI each. 95% bootstrap intervals for NDCG@5. No evaluation of candidate matching.</p>'));
@@ -49,7 +49,7 @@ function enhance(){
  }
  if(tab===7){
  area.insertAdjacentHTML('afterbegin',panel('Illustrative scenario · annual changes','<label>New positions <input id="flow" type="range" min="-30" max="30" value="0"></label> <label>Jobseekers <input id="seekers" type="range" min="-30" max="30" value="0"></label><p id="sim"></p>'));
- const calc=()=>{const c=d.study.coeff,x=+val('flow'),y=+val('seekers');$('#sim').textContent='New positions '+x+'% · Jobseekers '+y+'% → fitted stock change '+(c.const.OLS+x*c.flow.OLS+y*c.seekers.OLS).toFixed(1)+'% · Not a prediction.'};$('#flow').oninput=$('#seekers').oninput=calc;calc()
+ const calc=()=>{const c=d.study.coeff,x=+val('flow'),y=+val('seekers');$('#sim').textContent=translate('New positions')+' '+x+'% · '+translate('Jobseekers')+' '+y+'% → '+translate('fitted stock change')+' '+(c.const.OLS+x*c.flow.OLS+y*c.seekers.OLS).toLocaleString(({fr:'fr-FR',de:'de-DE'})[currentLang()]||'en-GB',{maximumFractionDigits:1})+'% · '+translate('Not a prediction.')};$('#flow').oninput=$('#seekers').oninput=calc;calc()
  }
  if(tab===10)area.insertAdjacentHTML('afterbegin',panel('Research files','<a href="/forward.json" download>Forecast traces</a> · <a href="/semantic.json" download>Retrieval benchmark</a> · <a href="/earnings.json" download>European earnings</a> · <a href="https://github.com/Simo-Mesbahi/talentlens-intelligence/blob/main/AUDIT.md">Audit</a>'));
  localize()

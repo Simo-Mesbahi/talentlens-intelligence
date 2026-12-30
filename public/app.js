@@ -1,6 +1,6 @@
 'use strict';
 const $=q=>document.querySelector(q), E=x=>String(x??'–').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),
- N=x=>typeof x==='number'?x.toLocaleString('en-GB',{maximumFractionDigits:3}):E(x),
+ N=x=>typeof x==='number'?x.toLocaleString(({fr:'fr-FR',de:'de-DE'})[currentLang()]||'en-GB',{maximumFractionDigits:3}):E(x),
  unique=a=>[...new Set(a)], panel=(t,h)=>'<section><h2>'+E(t)+'</h2>'+h+'</section>',
  cards=(...items)=>'<div class="cards">'+items.map(([k,v,t])=>'<section><label>'+E(k)+'</label><strong>'+N(v)+'</strong><span class="caption">'+E(t)+'</span></section>').join('')+'</div>';
 let d,tab=0,downloads=[];
@@ -8,7 +8,7 @@ const cache={};let requestId=0;
 async function load(k){if(!cache[k]){const a=await fetch('/'+k+'.json');if(!a.ok)throw Error(k);cache[k]=await a.json()}return cache[k]}
 const tabs=['Overview','Europe','Exploration','Skills','Forecasts','Earnings','Segments','Econometrics','ESCO search','Product lab','Evidence'];
 function table(cols,rows){
- const idx=downloads.push([cols,...rows])-1;
+ const idx=downloads.push([cols.map(translate),...rows.map(r=>typeof r[0]==='string'&&/^[A-Z] - /.test(r[0])?[translate(r[0]),...r.slice(1)]:r)])-1;
  return '<div class="scroll"><table><thead><tr>'+cols.map(c=>'<th>'+E(c)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+N(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><button data-file="'+idx+'">Download CSV ↓</button>';
 }
 function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
@@ -29,9 +29,9 @@ function search(){let i=document.createElement('input');i.type='search';i.placeh
 const objtable=(x,key)=>table([key,...Object.keys(Object.values(x)[0])],Object.entries(x).map(([n,v])=>[n,...Object.values(v)]));
 async function openTab(i){
  const id=++requestId;
- $('#filters').replaceChildren();$('#content').textContent='Loading…';
+ $('#filters').replaceChildren();$('#content').textContent=translate('Loading…');
  const needed={0:['sectors'],3:['skills','jobs','pairs'],4:['forward'],5:['earnings'],8:['atlas','semantic','esco']}[i]||[];
- try{await Promise.all(needed.map(async key=>{d[key]=await load(key)}))}catch(e){if(id===requestId)$('#content').textContent='Data unavailable. Select the tab to retry.';return}
+ try{await Promise.all(needed.map(async key=>{d[key]=await load(key)}))}catch(e){if(id===requestId)$('#content').textContent=translate('Data unavailable. Select the tab to retry.');return}
  if(id!==requestId)return;
  if(i===4)d.models=d.forward;
  tab=i;document.querySelectorAll('nav button').forEach((b,n)=>b.classList.toggle('on',n===i));$('#filters').replaceChildren();
@@ -94,9 +94,9 @@ function draw(){
  sub='Snapshot '+d.vintage+' · '+d.checked.slice(0,10)+' · Independent analysis by Mohammed El Mesbahi.';
  h=panel('Data checks',table(['Measure','Value'],Object.entries(d.quality))+'<p>Missing labels and duplicate skill rows excluded from counts by skill. Sector mismatch months compare aggregate stock and flow against national series. ESCO subset only. Cedefop not merged.</p>')+panel('Reproduce the study',Object.entries(d.sources).map(([k,v])=>'<p><a href="'+E(v.url)+'">'+E(k)+' ↗</a><br><code style="overflow-wrap:anywhere">'+v.sha256+'</code></p>').join('')+'<a href="/report.html">Open research report ↗</a> · <a href="/data.json" download>Evidence JSON ↓</a>')
  }
- $('h1').textContent=tab?tabs[tab]:'Luxembourg labour market';$('#sub').textContent=sub;$('#content').innerHTML=h;enhance()
+ $('h1').textContent=tab?tabs[tab]:'Luxembourg labour market';$('#sub').textContent=sub;$('#content').innerHTML=h;enhance();translateView()
 }
 load('data').then(x=>{d=x;tabs.forEach((t,i)=>{let b=document.createElement('button');b.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b>'+t;b.onclick=()=>{location.hash='view-'+i;if(i===tab)openTab(i);window.scrollTo(0,0)};$('nav').append(b)});
  const route=()=>{const i=Number(location.hash.slice(6));openTab(Number.isInteger(i)&&i>=0&&i<tabs.length?i:0)};
- window.addEventListener('hashchange',route);$('#language').onchange=()=>openTab(tab);route()
-}).catch(()=>$('#content').textContent='Snapshot unavailable. Please refresh.')
+ window.addEventListener('hashchange',route);$('#language').onchange=()=>{if($('#content section'))draw();else openTab(tab)};route()
+}).catch(()=>$('#content').textContent=translate('Snapshot unavailable. Please refresh.'))
