@@ -4,6 +4,8 @@ const $=q=>document.querySelector(q), E=x=>String(x??'–').replaceAll('&','&amp
  unique=a=>[...new Set(a)], panel=(t,h)=>'<section><h2>'+E(t)+'</h2>'+h+'</section>',
  cards=(...items)=>'<div class="cards">'+items.map(([k,v,t])=>'<section><label>'+E(k)+'</label><strong>'+N(v)+'</strong><span class="caption">'+E(t)+'</span></section>').join('')+'</div>';
 let d,tab=0,downloads=[];
+const cache={};let requestId=0;
+async function load(k){if(!cache[k]){const a=await fetch('/'+k+'.json');if(!a.ok)throw Error(k);cache[k]=await a.json()}return cache[k]}
 const tabs=['Overview','Europe','Exploration','Skills','Forecasts','Earnings','Segments','Econometrics','ESCO search','Product lab','Evidence'];
 function table(cols,rows){
  const idx=downloads.push([cols,...rows])-1;
@@ -25,7 +27,13 @@ function select(id,arr,val){let a=document.createElement('select');a.id=id;a.set
 const val=id=>$('#'+id)?.value;
 function search(){let i=document.createElement('input');i.type='search';i.placeholder='Search terms…';i.id='query';i.oninput=draw;$('#filters').append(i)}
 const objtable=(x,key)=>table([key,...Object.keys(Object.values(x)[0])],Object.entries(x).map(([n,v])=>[n,...Object.values(v)]));
-function openTab(i){
+async function openTab(i){
+ const id=++requestId;
+ $('#filters').replaceChildren();$('#content').textContent='Loading…';
+ const needed={0:['sectors'],3:['skills','jobs','pairs'],4:['forward'],5:['earnings'],8:['atlas','semantic','esco']}[i]||[];
+ try{await Promise.all(needed.map(async key=>{d[key]=await load(key)}))}catch(e){if(id===requestId)$('#content').textContent='Data unavailable. Select the tab to retry.';return}
+ if(id!==requestId)return;
+ if(i===4)d.models=d.forward;
  tab=i;document.querySelectorAll('nav button').forEach((b,n)=>b.classList.toggle('on',n===i));$('#filters').replaceChildren();
  if(i<3)select('months',[12,36,60,120,246],60);
  if(!i)select('indicator',['Vacancies','New positions','Jobseekers','Vacancies per 100 jobseekers']);
@@ -64,8 +72,8 @@ function draw(){
  h=panel(v+' · skills','<p>At least 50 ads overall. Momentum compares first-half shares in percentage points (pp), not annual totals. No significance claim.</p>'+table(['Skill','All ads with skill','H1 2025','H1 2026','Δ pp'],a))}
  }else if(tab===4){
  let a=d.models[val('target')],b=a.scores.find(x=>x.model===a.selected),r=a.actual.map((v,i)=>[m.slice(-24)[i][0],v,a.predictions[a.scores.indexOf(b)][i]]);
- sub='One month ahead · 24 validation months, then 24 rolling test months. Sector targets are newly declared positions.';
- h=cards(['Dec 2026 estimate',Math.round(b.forecast),a.selected+' · validation MAE winner'],['Nominal 80% band',Math.round(b.low)+'–'+Math.round(b.high),'Historical error quantiles'],['Test MAE',b.MAE.toFixed(1),'Absolute units'],['Test coverage',b.coverage.toFixed(1)+'%','24 observations'] )+panel('Rolling test · Dec 2024 to Nov 2026',chart(r,['Actual',b.model])+table(['Test month','Actual',b.model],r))+panel('Six models · same origins',table(Object.keys(b),a.scores.map(x=>Object.values(x)))+'<p>WAPE and coverage in %. Revised vintage, not a live trial. Forecast intervals are empirical, not guaranteed.</p>')
+ sub='One month ahead · 24 selection, 24 calibration and 24 rolling test months. Sector targets are newly declared positions.';
+ h=cards(['Dec 2026 estimate',Math.round(b.forecast),a.selected+' · validation MAE winner'],['Nominal 80% band',Math.round(b.low)+'–'+Math.round(b.high),'Historical error quantiles'],['Test MAE',b.MAE.toFixed(1),'Absolute units'],['Test coverage',b.coverage.toFixed(1)+'%','24 observations'] )+panel('Rolling test · Dec 2024 to Nov 2026',chart(r,['Actual',b.model])+table(['Test month','Actual',b.model],r))+panel('Nine models · same origins',table(Object.keys(b),a.scores.map(x=>Object.values(x)))+'<p>WAPE and coverage in %. Revised vintage, not a live trial. Forecast intervals are empirical, not guaranteed.</p>')
  }else if(tab===5){
  sub='STATEC · Annual gross earnings for full-time workers, nominal EUR. Means, not medians or individual pay estimates.';
  let a=d.salary.filter(r=>r[0]===val('industry')).map(r=>r.slice(1)).reverse();
@@ -77,8 +85,8 @@ function draw(){
  sub='Monthly vacancy stock growth versus new positions and registered jobseeker growth. Changes are year on year (%).';
  h=panel('Associations, not causal effects',objtable(s.coeff,'Term')+'<p>OLS R² '+N(s.r2)+'. 95% HAC intervals (12 lags), median regression and sensitivity excluding 2020. Contemporaneous measures share accounting relationships.</p>')+panel('Candidate shifts in annual stock growth',s.breaks.join(' · ')+'<p>Binary segmentation with three imposed breaks and a minimum of 12 months per segment. Not formal event attribution.</p>')
  }else if(tab===8){
- sub='European Commission ESCO · '+d.esco.length+' skills retrieved from the top 120 ADEM URIs. This lookup filters official labels; the offline benchmark tests English aliases only.';
- h=panel('Multilingual skill lookup',table(['English','Français','Deutsch','Nederlands','URI'],d.esco.filter(r=>match(r.slice(1))).map(r=>[...r.slice(1),r[0]])))+panel('Alias retrieval · '+d.queries+' queries',objtable(d.search,'Method')+'<p>One positive concept per query. Lexical matching on a small subset, not a test of real user relevance.</p>')
+ sub='European Commission ESCO · '+d.esco.length+' skills retrieved from the top 120 ADEM URIs. Label lookup with precomputed MiniLM neighbours. Offline benchmarks use English aliases only.';
+ h=panel('Multilingual skill lookup',table(['English','Français','Deutsch','Nederlands','URI'],d.esco.filter(r=>match(r.slice(1))).map(r=>[...r.slice(1),r[0]])))+panel('Restricted benchmark · 113 concepts · '+d.queries+' queries',objtable(d.search,'Method')+'<p>One positive concept per query. Lexical matching on a small subset, not a test of real user relevance.</p>')
  }else if(tab===9){
  let a=d.lab;sub='Synthetic Product Analytics Lab · Fictional users and simulated revenue only. Never included in labour statistics.';
  h=panel('Synthetic funnel',bars(['Acquired','Activated','Paid'].map((s,i)=>[s,a.funnel[i]])))+panel('Paid retention (%) · eight weeks',table(['Cohort',1,2,3,4,5,6,7,8],a.cohorts.map((r,i)=>[i+1,...r]))+'<p>Simulated revenue €'+N(a.revenue)+' · €'+N(a.value)+' per payer, eight weeks only. Not lifetime value.</p>')+panel('Synthetic A/B · activation','A: '+N(a.rates[0]*100)+'% · B: '+N(a.rates[1]*100)+'% · two-sided z-test p = '+N(a.p))
@@ -86,6 +94,9 @@ function draw(){
  sub='Snapshot '+d.vintage+' · '+d.checked.slice(0,10)+' · Independent analysis by Mohammed El Mesbahi.';
  h=panel('Data checks',table(['Measure','Value'],Object.entries(d.quality))+'<p>Missing labels and duplicate skill rows excluded from counts by skill. Sector mismatch months compare aggregate stock and flow against national series. ESCO subset only. Cedefop not merged.</p>')+panel('Reproduce the study',Object.entries(d.sources).map(([k,v])=>'<p><a href="'+E(v.url)+'">'+E(k)+' ↗</a><br><code style="overflow-wrap:anywhere">'+v.sha256+'</code></p>').join('')+'<a href="/report.html">Open research report ↗</a> · <a href="/data.json" download>Evidence JSON ↓</a>')
  }
- $('h1').textContent=tab?tabs[tab]:'Luxembourg labour market';$('#sub').textContent=sub;$('#content').innerHTML=h
+ $('h1').textContent=tab?tabs[tab]:'Luxembourg labour market';$('#sub').textContent=sub;$('#content').innerHTML=h;enhance()
 }
-Promise.all(['data','sectors','skills','jobs','pairs','esco'].map(async k=>{const a=await fetch('/'+k+'.json');if(!a.ok)throw Error(k);return a.json()})).then(([x,sectors,skills,jobs,pairs,esco])=>{d={...x,sectors,skills,jobs,pairs,esco};tabs.forEach((t,i)=>{let b=document.createElement('button');b.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b>'+t;b.onclick=()=>openTab(i);$('nav').append(b)});openTab(0)}).catch(()=>$('#content').textContent='Snapshot unavailable. Please refresh.')
+load('data').then(x=>{d=x;tabs.forEach((t,i)=>{let b=document.createElement('button');b.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b>'+t;b.onclick=()=>{location.hash='view-'+i;if(i===tab)openTab(i);window.scrollTo(0,0)};$('nav').append(b)});
+ const route=()=>{const i=Number(location.hash.slice(6));openTab(Number.isInteger(i)&&i>=0&&i<tabs.length?i:0)};
+ window.addEventListener('hashchange',route);$('#language').onchange=()=>openTab(tab);route()
+}).catch(()=>$('#content').textContent='Snapshot unavailable. Please refresh.')

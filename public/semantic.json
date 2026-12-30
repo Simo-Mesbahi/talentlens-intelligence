@@ -1,0 +1,56 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "checksums": {
+    "model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  "e5": {
+    "model_quantized.onnx": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+    "tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+  },
+  "queries": 104,
+  "metrics": {
+    "TF-IDF": {
+      "P@5": 0.1096,
+      "R@5": 0.5481,
+      "MRR@5": 0.4385,
+      "NDCG@5": 0.4661,
+      "CI low": 0.3734,
+      "CI high": 0.5503
+    },
+    "BM25": {
+      "P@5": 0.0865,
+      "R@5": 0.4327,
+      "MRR@5": 0.3449,
+      "NDCG@5": 0.367,
+      "CI low": 0.2831,
+      "CI high": 0.4512
+    },
+    "MiniLM": {
+      "P@5": 0.15,
+      "R@5": 0.75,
+      "MRR@5": 0.624,
+      "NDCG@5": 0.6558,
+      "CI low": 0.5761,
+      "CI high": 0.7354
+    },
+    "E5 small": {
+      "P@5": 0.1346,
+      "R@5": 0.6731,
+      "MRR@5": 0.5471,
+      "NDCG@5": 0.5788,
+      "CI low": 0.4903,
+      "CI high": 0.665
+    },
+    "Hybrid": {
+      "P@5": 0.1365,
+      "R@5": 0.6827,
+      "MRR@5": 0.5643,
+      "NDCG@5": 0.5939,
+      "CI low": 0.503,
+      "CI high": 0.6774
+    }
+  },
+  "concepts": 4112,
+  "dimensions": 384
+}

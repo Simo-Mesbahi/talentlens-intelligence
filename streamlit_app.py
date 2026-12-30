@@ -9,7 +9,7 @@ import plotly.graph_objects as go
 st.set_page_config(page_title='TalentLens',layout='wide')
 @st.cache_data
 def read(k):return json.load(open(Path(__file__).parent/'public'/(k+'.json')))
-d=read('data')
+d=dict(read('data'),models=read('forward'))
 m=pd.DataFrame(d['market'],columns=['Month','New','Vacancies','Jobseekers','Pressure']).set_index('Month')
 nav=['Market','Europe','Exploration','Skills','Forecasting','Earnings','Segments','Econometrics','ESCO','Synthetic Product Analytics Lab','Evidence']
 tab=st.sidebar.radio('TalentLens · LU / EU',nav)
@@ -66,6 +66,9 @@ elif tab==nav[4]:
 elif tab==nav[5]:
  z=pd.DataFrame(d['salary'],columns=['Sector','Year','Mean','Women','Men'])
  ind=st.selectbox('Industry',z.Sector.unique())
+ eu=read('earnings')
+ st.subheader('Eurostat • annual full-time adjusted earnings (EUR)')
+ line(pd.DataFrame(eu['rows'],columns=eu['columns']).set_index('Year'))
  st.caption('STATEC • nominal gross annual earnings in euros, full-time workers')
  a=z[z.Sector==ind].drop(columns='Sector').set_index('Year').sort_index();line(a);show(a)
 elif tab==nav[6]:
@@ -79,9 +82,15 @@ elif tab==nav[7]:
  st.metric('Implied vacancy stock change','%.1f%%'%(co.OLS['const']+sum(co.OLS[k]*st.slider(k+' growth (%)',-30,30,0) for k in ['flow','seekers'])))
  st.write('Candidate breaks (fixed count):',d['study']['breaks']);show(co)
 elif tab==nav[8]:
+ atlas=read('atlas')
+ st.caption('MiniLM concept explorer • closest neighbours by cosine, not simultaneous demand')
+ i=st.selectbox('Skill',list(range(len(atlas))),index=next(i for i,r in enumerate(atlas) if r[1].startswith('Python (')),format_func=lambda i:atlas[i][1])
+ st.dataframe(pd.DataFrame([[atlas[j][1],v] for j,v in atlas[i][3]],columns=['Related label','Cosine']))
+ st.subheader('English alias benchmark • 4,112 labels')
+ st.dataframe(pd.DataFrame(read('semantic')['metrics']).T)
  a=pd.DataFrame(read('esco'),columns=['URI','EN','FR','DE','NL'])
  q=st.text_input('Find a skill label')
- st.caption('Official ESCO subset · offline alias benchmark');st.dataframe(pd.DataFrame(d['search']).T);show(a[a.iloc[:,1:].apply(lambda col:col.str.contains(q,case=False,regex=False)).any(axis=1)])
+ st.caption('Restricted multilingual subset · 113 labels only');st.dataframe(pd.DataFrame(d['search']).T);show(a[a.iloc[:,1:].apply(lambda col:col.str.contains(q,case=False,regex=False)).any(axis=1)])
 elif tab==nav[9]:
  a=d['lab'];st.warning('Simulated weekly cohorts only. No observed users or transactions.')
  st.plotly_chart(go.Figure(go.Funnel(y=['Acquired','Activated','Paid'],x=a['funnel'])))

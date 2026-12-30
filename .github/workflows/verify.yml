@@ -12,3 +12,11 @@ jobs:
           persist-credentials: false
       - run: python tests.py
       - run: node --check public/app.js
+      - run: node --check public/enhance.js
+      - name: Verify release integrity
+        run: |
+          python - <<'PY'
+          import json,hashlib,pathlib
+          for path, expected in json.load(open("release-lock.json")).items():
+              assert hashlib.sha256(pathlib.Path(path).read_bytes()).hexdigest() == expected, path
+          PY

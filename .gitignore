@@ -7,3 +7,5 @@ __pycache__/
 .wrangler/
 models.json
 node_modules/
+upload.json
+*.tmp

@@ -1,5 +1,5 @@
 {
-  "vintage": "069ddd15dddc",
+  "vintage": "1b9ed05bd0f7",
   "files": {
     "skills.csv": {
       "url": "https://download.data.public.lu/resources/chiffres-cles-de-ladem/20260720-090109/datasc-skills-vacancies.csv",
@@ -33,47 +33,47 @@
     },
     "esco/045f71e6-0699-4169-8a54-9c6b96f3174d.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F045f71e6-0699-4169-8a54-9c6b96f3174d",
-      "sha256": "8ab7cc15b03f5ad3d8300e6493d4b9432caa664865ae581b84f5d99a96910fdb"
+      "sha256": "0f519238278e21a5bff735518bed063b905968eb3e5374f91bc11ae7456a4bec"
     },
     "esco/082967d4-b94c-4305-aa13-35a6aa8c5c7c.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F082967d4-b94c-4305-aa13-35a6aa8c5c7c",
-      "sha256": "e44895ef8d46a0947de4e0053339a3f9cdd2ebf7f7d296014d7b9b25f4687481"
+      "sha256": "76ec1a884a38625b03168d116a69adcf4e35bc0d39d884647bf100397073815b"
     },
     "esco/0a9acb6b-1139-4be9-b431-3a80a959f2f4.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F0a9acb6b-1139-4be9-b431-3a80a959f2f4",
-      "sha256": "74b91f7ac06796275c66ab93ac17f20682c808168337ab19be5e06ceb8f5d633"
+      "sha256": "9550560b816a8722d28783b8b470e855060761e8b356e6615491a95c42f4340e"
     },
     "esco/0da516ee-e70e-4384-be13-f5ff80be8127.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F0da516ee-e70e-4384-be13-f5ff80be8127",
-      "sha256": "d88c6a7fd6ec5f70e042f0a081c4df9e33778e8a436793a94849faca0d2b2e9a"
+      "sha256": "a10396e47a37357c518a91d911ff4f7fc513496a81835eb9fa65f13fcaea2cfe"
     },
     "esco/1177c6f5-09c5-4c35-873c-afd22d170ad3.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F1177c6f5-09c5-4c35-873c-afd22d170ad3",
-      "sha256": "7e16e814d6ce66593aa5a03cdb535e1d7568c3873e1f231565c3b97434fcc52a"
+      "sha256": "7148cd3b34ca4750e4a4a9576747190591dd20624d075212290774d708caa2d6"
     },
     "esco/1258cc12-37bb-4a12-b219-9c3d6b294533.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F1258cc12-37bb-4a12-b219-9c3d6b294533",
-      "sha256": "552ea26d057c15608b45dd1ea0c96373669062284eb5ee53f2fcd32248299e3a"
+      "sha256": "6622d25f84dd9594d9e63d814e12e8dfe8a6d2acd001bc034f9dffd7042091b1"
     },
     "esco/1349751e-dfb5-492e-89af-e7d9bd2546ac.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F1349751e-dfb5-492e-89af-e7d9bd2546ac",
-      "sha256": "c8f3daeee30408e5fed1f099bcea66c2e4f6b85bd689786fe6d30b0dc530714f"
+      "sha256": "18fb017071139198d2c8ad19fe321b4d556d466d4cb67b95d8139dede4fbd0ed"
     },
     "esco/1448431a-4fe5-4ca3-83db-665e0df3f130.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F1448431a-4fe5-4ca3-83db-665e0df3f130",
-      "sha256": "d5cbec3468ec382ce04aaf442aa1a72df7b995b32ec0f93969addaec0c939879"
+      "sha256": "2691bd0d2376cdfc55da208c9e2ea7d35e2890a8f4aff0301ab089491821a8a3"
     },
     "esco/15a33d76-4640-438d-ae64-fdc0c1d3eebc.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F15a33d76-4640-438d-ae64-fdc0c1d3eebc",
-      "sha256": "494340faa892128ed77e8df16617ba1e55e2f1825d8a7c5abef32371da74985a"
+      "sha256": "b60bd684f3cb52d4ead4afb353634cd7c121d6ddda53f0b7a8e6d95a4d67c677"
     },
     "esco/15d76317-c71a-4fa2-aadc-2ecc34e627b7.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F15d76317-c71a-4fa2-aadc-2ecc34e627b7",
-      "sha256": "84b90d120804db6b260e9293edc65a04fbc3e50a8b2bdaae34419f4471b39a11"
+      "sha256": "b1cb75cd91d1a2a33cce1dc7c86c890e5332595cb828eccb20be78f722a94e0c"
     },
     "esco/1638fad2-6858-477d-8ee9-2aa463870602.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F1638fad2-6858-477d-8ee9-2aa463870602",
-      "sha256": "e0508703edb3327b7997bec14dcf3156aac842b68a78d92d649c6b71b74f0f7c"
+      "sha256": "35769aebfef3013debbe6a79551e2d5e184b8f49c58d34bfbf41a29ac50ab443"
     },
     "esco/1973c966-f236-40c9-b2d4-5d71a89019be.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F1973c966-f236-40c9-b2d4-5d71a89019be",
@@ -81,127 +81,127 @@
     },
     "esco/199f7919-5114-41b6-b6a5-41e0e4896ec1.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F199f7919-5114-41b6-b6a5-41e0e4896ec1",
-      "sha256": "41762cd6437c1b01366cb25685ad2decc46e146557f502d53e977654ced9b8cb"
+      "sha256": "a44b717d8c74129767ead7597f02032ae1ec6d2946d489069b05781cb048c591"
     },
     "esco/19a8293b-8e95-4de3-983f-77484079c389.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F19a8293b-8e95-4de3-983f-77484079c389",
-      "sha256": "5d81e62eed1a3b477c5eabb8542608606fd3b7992d3d40a57db57faa4c1854d8"
+      "sha256": "75259e57bd079ac93f66a26c0c10596caf12e7e54928bbf3e7a110766a41d1b5"
     },
     "esco/1e38f5be-bb7d-42c5-8301-c16cf400f8ee.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F1e38f5be-bb7d-42c5-8301-c16cf400f8ee",
-      "sha256": "98a282956870c7205056551f581bd18597c570fe7927c25f6852916a0adb5bf5"
+      "sha256": "f48b17f6d264636e590da1fcbdee1be6e9e559682b28a81fd9e2c072ccc4d325"
     },
     "esco/1f1d2ff8-c4c1-45cc-9812-6a7ee84a73cb.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F1f1d2ff8-c4c1-45cc-9812-6a7ee84a73cb",
-      "sha256": "ed7811fb58cceb1bb13eb9a7ddb415eb378d7139d5ac8e8179108c4ea9f19208"
+      "sha256": "b2c0889bcbe8e05caf0488f4479c24a198e03e2cb735cd907963ef558fc70bed"
     },
     "esco/21d2f96d-35f7-4e3f-9745-c533d2dd6e97.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
-      "sha256": "0423160ab23bac41fd17d978c52bd36351f88a7b25e1252e6fb0f8aa6690bef6"
+      "sha256": "bb9c3ca3e43bcb1a074e1396fd213ab70c8fe0be5169212e932f50ab0ec56ed9"
     },
     "esco/234aeb8d-56c3-4531-9193-1c5e6a8d16cb.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F234aeb8d-56c3-4531-9193-1c5e6a8d16cb",
-      "sha256": "3d5546560a1aa253a01adb1d9033696f6a13e619716da1fc93c91ff2c8b6a800"
+      "sha256": "04b4747e8ac8290f57cb91c199b8c652afb395082ef15aef27a9e17a32f6f8d0"
     },
     "esco/26a6e6d2-1c9a-4d7e-8c04-5ba16d1f53da.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F26a6e6d2-1c9a-4d7e-8c04-5ba16d1f53da",
-      "sha256": "4a152a502d3ba6cf497e220deee92c7d994ffd91b4cc8e6c08ce97c25dc0d08b"
+      "sha256": "016cd8c05eff83eb136c99ca8c212a0056924eeb91383e44fa85a33e83cd2b87"
     },
     "esco/334e3e49-fb02-4051-809a-f06adfdc1c40.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F334e3e49-fb02-4051-809a-f06adfdc1c40",
-      "sha256": "a7fc94d05e08b0509e2fe8170a864a9474d3559d47b308c65f30c02aa7883a7e"
+      "sha256": "c365adbeb87d00bb3e30f0a150e37a08288b2b4e2b9d1b18790d3f385033971d"
     },
     "esco/339ac029-066a-4985-9f9d-b3d7c8fea0bb.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F339ac029-066a-4985-9f9d-b3d7c8fea0bb",
-      "sha256": "2fd9b2b3a158b57b0027fc3fa40dfce15d0d9b69cc34d86c6036f89098f9dabf"
+      "sha256": "23817d18d0666ecc9725b44d858d198caf186051cc7352605e301a50e9e5868b"
     },
     "esco/3cbe8b8d-69ba-4faa-9a7c-4cb95769df88.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F3cbe8b8d-69ba-4faa-9a7c-4cb95769df88",
-      "sha256": "37974e5019a653223337f8af7401fe68102c6369ce10d9dbd755fd27a706941a"
+      "sha256": "de9ff71049723ac8592d0978e286a00630502365294ad2b055360c81439bb5cd"
     },
     "esco/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
-      "sha256": "35f02ac452cd435444a91c242a1b28173bb4ce246ebe078340a9bd5d88d9b6a6"
+      "sha256": "de5c619eaa8bdb26a47ba1b04e7e43c91d7abc3ad056f3e4214a690f8d41f8c0"
     },
     "esco/429062f1-a958-43ea-83dd-4e1af078c156.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F429062f1-a958-43ea-83dd-4e1af078c156",
-      "sha256": "bbc1aeae7d07e16ac2948f2b52d94704538cb01359a2e2f2a165c3fddd78204d"
+      "sha256": "a5718e1bd1aa61f119cfa54d4f12b87c69167f80abc967a4c4f00e3c7bf636cb"
     },
     "esco/4339176e-3acd-4f7f-a5d9-445bee3d23f2.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F4339176e-3acd-4f7f-a5d9-445bee3d23f2",
-      "sha256": "d60c3386b1ef90a252b7e44bdfcbc66887930d5c54991fa355b9172779fc641d"
+      "sha256": "b4601d5dba6b9a29e8499e2a1524e5c6c9ee820c5b28e6823cf9be6daa89b257"
     },
     "esco/43ae58b9-5e56-4524-b45a-b422777a0576.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F43ae58b9-5e56-4524-b45a-b422777a0576",
-      "sha256": "6a6ad9b7813e1c06474a52f47f79a6a9d53aba87a340c8662cb9ef645d173c59"
+      "sha256": "785638df05bed0549e0e24235a616fbbc2c59afa5910b9f71402dbfc26bdca95"
     },
     "esco/450de541-797a-4da0-9fe4-a81471c8047d.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F450de541-797a-4da0-9fe4-a81471c8047d",
-      "sha256": "a74d124ca8a91d92fdd2ce778429a33734ff50f3e2db987e43a7038c2359dff1"
+      "sha256": "9003002734e27457ed4f819027c2d09996eda907974973b04a5ca97e41297e6b"
     },
     "esco/469e19ed-a0bd-445a-ae2d-4ba9430e296b.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F469e19ed-a0bd-445a-ae2d-4ba9430e296b",
-      "sha256": "7802a1d46ea33f428d34522cd8d43495028fad3d9a7175abba2f315474439acf"
+      "sha256": "5894a8b6ad17d11bd9d632cd5d58a84a123803094f57e7e10273c38f42d297d5"
     },
     "esco/4812a4ea-dc55-4dc6-b9b0-4a59bba2c647.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F4812a4ea-dc55-4dc6-b9b0-4a59bba2c647",
-      "sha256": "c993ad5784c9a020d97e5a81420a53a245ee711133bcb84e587d487dfda80f43"
+      "sha256": "52e8fcd2925fe0a1ecf8825ffc4f96070a5209e5c37feb8a894a3c5b125519f4"
     },
     "esco/49de9958-2aa4-4eef-a89d-fe5d5bcd28c4.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F49de9958-2aa4-4eef-a89d-fe5d5bcd28c4",
-      "sha256": "c500ad5acb466d80ae76eb038f093c59d16401fde00bc5f19e94f07994c413d9"
+      "sha256": "d0f5cf98b0e4358742f5a9336111fc9158a98a836dcd44f17637669ef7fb2d28"
     },
     "esco/4a460161-eaea-4fe2-bd0e-164ccc635be1.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F4a460161-eaea-4fe2-bd0e-164ccc635be1",
-      "sha256": "1b9252dc4b33496c41a74d7c6f6b7440e17d4e4beae82d2dfeb64bd47497e170"
+      "sha256": "1a443762eb2d5500a06fa4ae34e145f62933561ca686fdeb7c966c24618d6057"
     },
     "esco/4a855abe-ac5b-4e95-ac10-3c1adceeee28.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F4a855abe-ac5b-4e95-ac10-3c1adceeee28",
-      "sha256": "518d3c796d2c87d56a59866439b75ec331c0b920a3747c00a2af32f28c8d419e"
+      "sha256": "d74d68bb29549e62cd1548e047ed0d14ef8604d4669d14cd93c414d0f39c8a2e"
     },
     "esco/4b3c8605-819d-4b38-83fc-f23663e78dc9.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F4b3c8605-819d-4b38-83fc-f23663e78dc9",
-      "sha256": "78a24998a45f827ea0abefc5204afca0be203e142249f6f19dee4bf7791062c3"
+      "sha256": "90c7b5a674dd74bbd910d23574d226bf7a805400624483018363c06fde94624a"
     },
     "esco/4bd6e2ad-bf69-4198-b3ac-3baabd9da46e.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F4bd6e2ad-bf69-4198-b3ac-3baabd9da46e",
-      "sha256": "b9b2e539a005a658e15abb726febae07841b2c769b9c9f61acb4dd1edc33198c"
+      "sha256": "a4c26a88d9d119435cf7fdbe97d8fc05763b374f035d62b743966c579abb929b"
     },
     "esco/4ca91852-c534-4b98-ab1c-59a126534c88.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F4ca91852-c534-4b98-ab1c-59a126534c88",
-      "sha256": "a46e0bb5d4a065947b8d3bffa67d3547bc6b258a97f6bb16cdd525027bdcfa0a"
+      "sha256": "a9f54576570e8c250c58a158beb56543d940006c0436aee3a0448f9f0c27d0e2"
     },
     "esco/519e801b-3cc4-44d4-bcf1-32fdb9a77e51.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F519e801b-3cc4-44d4-bcf1-32fdb9a77e51",
-      "sha256": "b54ea63332c2b6896a3961470dff637942f15657e51a4b1a9a48386af184b4d0"
+      "sha256": "fff3529d89f940b144292a2ac3fa3b35e38bd89f6d3a490acb350cc607b16a0a"
     },
     "esco/5592ab32-4e7a-4cda-8e64-ca36d5de8a10.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F5592ab32-4e7a-4cda-8e64-ca36d5de8a10",
-      "sha256": "a5b05f1d23ed1331125d107bcb301bca1f01de4752ba03e82ea2b960a7c0bb5c"
+      "sha256": "9dcdcf9684174551cbd895063587fe2a410c70fcd96865d020c9da4fc9f0ebe3"
     },
     "esco/584c13e8-fd06-4ca3-a45b-cca5b2f147a7.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F584c13e8-fd06-4ca3-a45b-cca5b2f147a7",
-      "sha256": "63be53220930750dc75bf43d7a8f9f86b2579cffe372aa6b5cbf1e2b6174d971"
+      "sha256": "4e80a224e07c281d23d2e66f65ca67433cb169aedae118bc264d34811d79c69f"
     },
     "esco/598de5b0-5b58-4ea7-8058-a4bc4d18c742.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F598de5b0-5b58-4ea7-8058-a4bc4d18c742",
-      "sha256": "06c05fc7b4af7a3050faf4c48a768e65b66837d688b00cff84188a7c85a2d688"
+      "sha256": "12f83a16f9758f6d15e4164597d691986399a8ae05ca5f1a3737053b86f0575c"
     },
     "esco/59ad10b1-6f71-4dd4-ad1f-a1fdf68bc2fb.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F59ad10b1-6f71-4dd4-ad1f-a1fdf68bc2fb",
-      "sha256": "b3a7eac677bf6a170d960eef210e01183ef3ff198eddfec8ea598f8e9882299c"
+      "sha256": "fd4a1461b559b87d93a9315c90e69820ed0172dc2c8b062770def102bba61d80"
     },
     "esco/5ba1d5b9-3f8d-46ca-bf9f-2e9ca65d1350.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F5ba1d5b9-3f8d-46ca-bf9f-2e9ca65d1350",
-      "sha256": "0f260ec7c3a7fcae2a84c91c12d0a1d56d1013f3093c8ac5bddcee4575dc94c4"
+      "sha256": "cb12e7f40798e848151ed3210a95bfafd7ae6850cc716a03ed2eda6b6f780e44"
     },
     "esco/60c78287-22eb-4103-9c8c-28deaa460da0.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F60c78287-22eb-4103-9c8c-28deaa460da0",
-      "sha256": "e573b4124431e49780f0f9a277444a86e82330cc56dc8befa9a24d4d97803202"
+      "sha256": "3471208d47da27e7d7631228d2474172238ac9adbe03fd2d611e41fc93b3423e"
     },
     "esco/61970f8b-099c-4e7e-82e0-9ccdced0baf3.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F61970f8b-099c-4e7e-82e0-9ccdced0baf3",
-      "sha256": "aa9832b7fbc145426811fea73d31b176e5ef38631a1b43c9e1506e8dcec61300"
+      "sha256": "f8daab186a3b3e4f823563e2821d81bbbc3ca8a89fca8768ad38c47788587875"
     },
     "esco/658605f2-1c95-49f0-bd98-0af7b15ad0b0.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F658605f2-1c95-49f0-bd98-0af7b15ad0b0",
@@ -209,115 +209,115 @@
     },
     "esco/6d3edede-8951-4621-a835-e04323300fa0.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F6d3edede-8951-4621-a835-e04323300fa0",
-      "sha256": "ce07eb27e07a7e998c213fbf32c4610840a6b205fb9b7ab0ed2d8e0bb3b4b0c7"
+      "sha256": "559f28e47ddfd6c235e30a72293ee2353f88cb63d2fe16c22d44ff6afaed57ff"
     },
     "esco/6eff134b-e34f-4d6e-a6e8-5e47cf2228d0.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F6eff134b-e34f-4d6e-a6e8-5e47cf2228d0",
-      "sha256": "a2c2c9348330b9cd721f6809b772a228fb45b229076dee3bfd538389b2a98238"
+      "sha256": "fb4684a00cded0c034153453abc5e8774770e10f5b884a6779f87d877b085cc2"
     },
     "esco/6f6163dc-a801-416c-86e9-ce857d71c24d.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F6f6163dc-a801-416c-86e9-ce857d71c24d",
-      "sha256": "e2a9202974900dcf0293d618d59acfc0c89a86ca3542007ea94f3d3bdccff1b2"
+      "sha256": "5e1f5b3c610bb84f6748a401558f1986426c62f5f098ab8873f7f6e8e8ab7ed2"
     },
     "esco/70198e4e-86ad-4acc-a9eb-e24e2c107d18.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F70198e4e-86ad-4acc-a9eb-e24e2c107d18",
-      "sha256": "d917cbd4953e0bebaf003552dce3a31cdff0a45d08e2810a153ac831b5cdf13e"
+      "sha256": "87d4b10e1e52291e338c2d7f92fee676cded5d9731213fea3cf4d5750f5e1098"
     },
     "esco/7111b95d-0ce3-441a-9d92-4c75d05c4388.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F7111b95d-0ce3-441a-9d92-4c75d05c4388",
-      "sha256": "8d7a0ce127a9af9376d50c0fa71dcaa6911e752a941b9dbbf3dd1cd6e3f92727"
+      "sha256": "979616044b2546e1e0466bfcc942bda16ce410d638b12723d46e45a6db165712"
     },
     "esco/749ce4c2-4dfd-461a-a8f3-0f6914814d3e.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F749ce4c2-4dfd-461a-a8f3-0f6914814d3e",
-      "sha256": "66da2033ef91bf5a0c2a25cc8b57aa295fce0f7846b88e6cb8dc29b0f4472ef6"
+      "sha256": "04ec11738b295cfbfa6a1ed5e1558a53d3398a391c5dfadad532fad7b720df58"
     },
     "esco/75b30aeb-34c0-40f4-b77d-271d75a98b14.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F75b30aeb-34c0-40f4-b77d-271d75a98b14",
-      "sha256": "ecb205c544974c89d57b2abf3b7cd1a0d64ae141d90b3191f4462027810b65b4"
+      "sha256": "fcd79df8cf5d3b0aaccd50146561178ce3729e6b3817eb166a2be5582d866b47"
     },
     "esco/75d8e5d9-bef3-418b-9011-01bff9f27207.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F75d8e5d9-bef3-418b-9011-01bff9f27207",
-      "sha256": "ac1dbe0e50a79daf33fe19d29b8882290dbe0b082f887ffb273bb7422af6bfae"
+      "sha256": "64fc01527b331b06ac5d6e5c94d0d0b78a0daffc1cfef5f806b06ff08fd18802"
     },
     "esco/7954861c-86d4-4529-afbb-2c23dab9ac74.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F7954861c-86d4-4529-afbb-2c23dab9ac74",
-      "sha256": "4bd89ce84bf827fd5d3c38357ab603cacc4f3e12683d69233557805f825a0186"
+      "sha256": "91b041922a8092df26d23a151035554d6b87beffa2b01a87a57bd31707b917d2"
     },
     "esco/7a147904-22b3-498a-b4d9-7bceeb86b45d.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F7a147904-22b3-498a-b4d9-7bceeb86b45d",
-      "sha256": "4a4f8e2d3dd6aa466f39645959e2ec974c17ee125e2537efe0c317b0f022eca2"
+      "sha256": "48133b470c954af49ac0b0378c298ec1fd7f6e394f15b6e1b48cdaef36559231"
     },
     "esco/7b5cce4d-c7fe-4119-b48f-70aa05391787.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F7b5cce4d-c7fe-4119-b48f-70aa05391787",
-      "sha256": "a2656da48993a76fe33a58982783cf22b3ef9fb1ac09a9e934ba1693cb49b92c"
+      "sha256": "009969217a1cf1a10c901c590f9a753e47bdfc5bc4e22d607195de4ab08d446a"
     },
     "esco/7ee4c2ea-b349-4bd2-81a3-ec31475d4833.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
-      "sha256": "ad28845c2cb5dc5252d1d825ca2f8171f18892731ac7d4ed4e979c03dac7ee67"
+      "sha256": "0d9f195ed6b20de3d42bc152ab5eb968a0b72a8ca44a68b36ed7d6a5658a634c"
     },
     "esco/810df100-e85a-4c13-b619-34030a75ecc2.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F810df100-e85a-4c13-b619-34030a75ecc2",
-      "sha256": "e8a42b0c5baec91b1f3b8b3876c196f2df517103fa8412c6d821a84394c95d0d"
+      "sha256": "918b34d96bde9f4a5a384840c9762a4a110343cc3918f689cb042e1927dc6fca"
     },
     "esco/81633a44-f1db-4a01-a940-804c6905e330.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F81633a44-f1db-4a01-a940-804c6905e330",
-      "sha256": "fc1468bd9af48ef292d5d3ff6734454dffcd80fed6e0a8d253be64b197180cc7"
+      "sha256": "459be4bf1cbb3f59e27d29a17a07ca2ff4045319ca89563b937a3d3dce3b2780"
     },
     "esco/83e6510b-ffeb-4aec-959c-4265fd0ff7b7.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F83e6510b-ffeb-4aec-959c-4265fd0ff7b7",
-      "sha256": "e4928ca50dbb6d80585dbd86b457c054c923e5899a787becf1fe280f4daedf32"
+      "sha256": "6ace10eecfc5ab74328586af315ad26956705a0ae5edcf4621eac2eab6117232"
     },
     "esco/86d2e2ea-1ba2-4aa6-b465-8a1f9abc81b8.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F86d2e2ea-1ba2-4aa6-b465-8a1f9abc81b8",
-      "sha256": "94fdefccc7f1381309e2b883aae9c72f8ff78f737cac43fb0bc97b643753a34a"
+      "sha256": "f13c31061f05ed98ddcf2c0e124b412d08ecc963786700c5b042c81852ddec29"
     },
     "esco/88af9294-b697-4687-ae19-aefbb6234dfa.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F88af9294-b697-4687-ae19-aefbb6234dfa",
-      "sha256": "5c506205a8fdfb8dcff3d9eade04e7f85bee75b942758979e1f500057fa0e118"
+      "sha256": "72b944e46b5ea202d7f8cdee913abeab709407a3c9dde8986653136bebb9604e"
     },
     "esco/8d202e22-85e9-47b1-a1e0-3296d17244cd.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F8d202e22-85e9-47b1-a1e0-3296d17244cd",
-      "sha256": "5b646dd0b3b94128aca298f6cad4d7636cfbb143145b703f056b75433f0e1e96"
+      "sha256": "938fc1282353312f67d1ca9850052e0a10d0cc0d1bbdcb75eeb5b5a8417e9c57"
     },
     "esco/8d4271ca-c9fd-40b3-875f-15f78332a49e.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F8d4271ca-c9fd-40b3-875f-15f78332a49e",
-      "sha256": "dde884135e77e169b4c60be9d346ecafae13adb6fc371e03d536f2be95edef6a"
+      "sha256": "95cc5734a6344aaf040488771a7971c5b9e741156cc58037b9bdbbb002573df5"
     },
     "esco/905b6acd-377b-46b9-9d80-e47e9ca789ca.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F905b6acd-377b-46b9-9d80-e47e9ca789ca",
-      "sha256": "1a784a587850a148512aedaa624c1500f39d6e18d7fce554e7227b5c77f4df83"
+      "sha256": "b006d31b5a62a52c0771a0b10c40973eb702b72704a51cd7a6fe49abfeec5594"
     },
     "esco/91abe492-18be-4cce-93c7-0dca07072363.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F91abe492-18be-4cce-93c7-0dca07072363",
-      "sha256": "b5a27feb1e0d90bf2a4053bd75b26a215cbe70dd921589eb4c37db8113561237"
+      "sha256": "bfa021e13dff381b68555acd6b07c79bd46ccc7c9a371393633cec0d2fef7c45"
     },
     "esco/91d06ad9-245e-4ecb-bd18-624eed884108.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F91d06ad9-245e-4ecb-bd18-624eed884108",
-      "sha256": "555666616565f547aeb32f2c1e1a4b8cabcf7ed7581d637a609dbe01f5c033bd"
+      "sha256": "0a6d22e3764c4685a8577cb3bd324d8bbed537dfd57f7aa0d27f9ad2befeaaf7"
     },
     "esco/95c35c3a-035f-47c2-90cf-7e934d20fc08.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F95c35c3a-035f-47c2-90cf-7e934d20fc08",
-      "sha256": "1199e89bf59b0129440a9763a5dafcc70730f4e381257ea99e6be6bef119ae67"
+      "sha256": "7c302f17e331408fdaef41aa0cec261416b264da8b623fb07bd91939ccbeb94f"
     },
     "esco/99571e68-801f-49af-a897-5f75996642e1.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F99571e68-801f-49af-a897-5f75996642e1",
-      "sha256": "deec49ad0cce1100ae3bf8d0105ad12d3b9e5a513f1ebb8ce920fbea2f2718fd"
+      "sha256": "9fcca11ce751dfa6ada8590c41735623f379cdf3f96ea5492f05944242712259"
     },
     "esco/9e84a506-df06-4be3-874a-fa01293e3dd5.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2F9e84a506-df06-4be3-874a-fa01293e3dd5",
-      "sha256": "feff15a5f822c87636c38c2ac3e889fd219d5297f2575fa058ced57847cb3c0b"
+      "sha256": "8e412a039f948d885b5da23920f166b1775c3c5a965a2117aebf346b4a1e4d81"
     },
     "esco/a0cad388-3c4c-4786-b238-fc39f8c495af.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fa0cad388-3c4c-4786-b238-fc39f8c495af",
-      "sha256": "9bdbce98e559b72a25b6cd4b102ff458027ecf59f3051e38abab4d7d61fe44bc"
+      "sha256": "247b2c26d21254751f9cf1ad95d0e5372986b56de9955080b3eeb56f0e7aa874"
     },
     "esco/a117f32c-662b-4dd9-b739-1230dd04cb60.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fa117f32c-662b-4dd9-b739-1230dd04cb60",
-      "sha256": "c9c42f73b26cb91ec4238e5ec061265dac03ba08dce2f3751a9252d6049f8af4"
+      "sha256": "26a18c4dcf6ff1f46431df1f5b326fcad45affaef3bedf001c0934c375d659ee"
     },
     "esco/a4346013-a967-4a58-a533-6b32ad1364c5.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fa4346013-a967-4a58-a533-6b32ad1364c5",
-      "sha256": "a6e99bd55a3cbc6504e9914a02a649f9eeae2c627fec4586c4498b9627db5114"
+      "sha256": "ff9c1ac32585b8159b7e9b338b183ebd772a30754e1b7d59b2816ff00ad9de5d"
     },
     "esco/a941f0e5-e015-4249-aaa4-25106dcbb4a1.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fa941f0e5-e015-4249-aaa4-25106dcbb4a1",
@@ -325,51 +325,51 @@
     },
     "esco/ab1e97ed-2319-4293-a8b7-072d2648822f.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fab1e97ed-2319-4293-a8b7-072d2648822f",
-      "sha256": "6ad30ffb10eaeea54c1067672757c1829fd3d2ba2ff532ea55110a9660039ace"
+      "sha256": "a7a89f1bd5478d7bdef48d3e6270119dcaa89180b0d91b8a86e65c2ea74ec898"
     },
     "esco/ab986bc4-df92-4351-9ac1-aa75af943cf7.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fab986bc4-df92-4351-9ac1-aa75af943cf7",
-      "sha256": "fe24bc909deae6dd9331b8efd8fcb389d9ba7de9ee638e84d8d9da1cc8b5c9e3"
+      "sha256": "7653ee852838651fa500c7e43a28fdfac68ce094d84af0aea8c8b2185710f9a4"
     },
     "esco/be6ab363-3de1-427f-a8ef-85d5b0250822.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fbe6ab363-3de1-427f-a8ef-85d5b0250822",
-      "sha256": "ac603bf83945823a843dd154454c407fd6d5e041b1bfff2c79c42fdf69d68f53"
+      "sha256": "4096366bc032cd9c0dae2f605fe8850a9f892ffb597df56871a167752a75da9e"
     },
     "esco/bec4359e-cb92-468f-a997-8fb28e32fba9.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fbec4359e-cb92-468f-a997-8fb28e32fba9",
-      "sha256": "b65c55ac213cb148a43b8ec581a4e5206bfac6e67bc608b0077cc745245d99ce"
+      "sha256": "34f9cba790b13ee101ef98494302e8040cee607af05f53a108cb23af1cdedb13"
     },
     "esco/c29aa9d2-4da8-4bdd-831c-8d4a2fb51730.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fc29aa9d2-4da8-4bdd-831c-8d4a2fb51730",
-      "sha256": "417da1395e3a42e80c9c54dd05ba19ae4ed386fb4fd3fa91b93dfe250ed9c973"
+      "sha256": "894a8f90b3a9108c79c94add9029910e708dcff4a3296390c9db55cfdbe9e535"
     },
     "esco/c624c6a3-b0ba-4a31-a296-0d433fe47e41.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fc624c6a3-b0ba-4a31-a296-0d433fe47e41",
-      "sha256": "ca34f4ad38531b6ee20bb2636168a78de62e45c445bdf4ed2b4301350ff3343b"
+      "sha256": "f83f0fb7da52dfb9cbc067b3c27057c8ac55f6b90343b2b81e86240ad4dd5d50"
     },
     "esco/c7cc6dc5-d56b-4323-8e5c-47c4022f615f.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fc7cc6dc5-d56b-4323-8e5c-47c4022f615f",
-      "sha256": "f781d758373c0ff178edc12c7fe8545f0bf9c4ae430dacfdb7c3268caea807ef"
+      "sha256": "ef5459fed21561e79e138738df171b6a3ff455aecca826ec6799442c613e0a6b"
     },
     "esco/c8ac1986-38fa-43b2-89dc-50a4beeb420e.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fc8ac1986-38fa-43b2-89dc-50a4beeb420e",
-      "sha256": "b1e9d4359e4df38b654ed2cf5b4fd673469b92405567d0ac872ce7c076ead4d8"
+      "sha256": "1e2b327a60c0d1f2736ba1bab090d6b96ee8236254228d77244ee10d825a5af9"
     },
     "esco/cb668e89-6ef5-4ff3-ab4a-506010e7e70b.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fcb668e89-6ef5-4ff3-ab4a-506010e7e70b",
-      "sha256": "07e47c5a29fc7664f3575f4d8da921936aa19f0a5eb9bc5dd54a02be5f6babe1"
+      "sha256": "0dea964b00f970520ace20d1151d6934daaa68e27deb34274aa65aa6733a21d1"
     },
     "esco/ccd0a1d9-afda-43d9-b901-96344886e14d.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fccd0a1d9-afda-43d9-b901-96344886e14d",
-      "sha256": "d72c65c26f89aa2ed1a14ad30599f30207b0f710ca5b89f7efc9f10783b331ac"
+      "sha256": "3ee0a1eb5a93ef6a01ca118a153c233d7c041e94a23b5095a20a9104d8651caf"
     },
     "esco/cf310cff-0d28-4dbc-9dbb-cc500a3196c2.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fcf310cff-0d28-4dbc-9dbb-cc500a3196c2",
-      "sha256": "ac243fb26695bc539edf9141bdce98b8788802ddf48ff4e3fb8d0f02588a524b"
+      "sha256": "6b7e10b511998730beb266058d2dfcd00bca882c692d3e844e3e8ef61b71dc40"
     },
     "esco/cffc3e97-e942-4b13-a2f3-0bf4910c06d3.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fcffc3e97-e942-4b13-a2f3-0bf4910c06d3",
-      "sha256": "bad7740201b445d2573f4e7f4ddb880af2f60870c58bba58927efd394f436371"
+      "sha256": "8df43e3b36a7be6c4213f125230a1f202fe0061b0a5cf80e33503bb21a6131ea"
     },
     "esco/d433c82e-fa7a-492e-a8fd-eee7b39e4c48.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fd433c82e-fa7a-492e-a8fd-eee7b39e4c48",
@@ -377,31 +377,31 @@
     },
     "esco/d47b9f28-8131-4efd-8801-53f226955f21.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fd47b9f28-8131-4efd-8801-53f226955f21",
-      "sha256": "65818f31e1ad2ec5cd9bf81eab4d83316d10d56b7084053e346f400800440756"
+      "sha256": "2a09659ec08cf31df08521d7c3066296e53d5e2df41321c5b3ec1ebaddfd50f7"
     },
     "esco/d62d2b4c-a6f8-439e-8a1b-4f29ab5f2c47.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fd62d2b4c-a6f8-439e-8a1b-4f29ab5f2c47",
-      "sha256": "003832625bbd65e2399a835ae8e82a8ea9cbb047eb2f7b5d0b7292f7e2b3ab3c"
+      "sha256": "a3f39e3392e238a7c35304002c8f15388cbbc8eee8573b0b34ed01cd4fbc4117"
     },
     "esco/d9013e0e-e937-43d5-ab71-0e917ee882b8.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fd9013e0e-e937-43d5-ab71-0e917ee882b8",
-      "sha256": "20dd0485e4b171ad257ff28fd071dbe2aff69b07ecfa543ba197d56420087375"
+      "sha256": "9e9ac3ed0d37f33f56c49752b1c36a92b467800d7e2bef20414699dc5064139d"
     },
     "esco/dc72ad0a-c5dc-4abd-bc0d-ca43e82162e1.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fdc72ad0a-c5dc-4abd-bc0d-ca43e82162e1",
-      "sha256": "e41e0527cd0d6159561209786fd49330005a5240cff7bc889cc74af33c9ecdd5"
+      "sha256": "5441c97baa4950558d68f0f30d1f18514f3c224236fa5e374cf3ea0489c558c3"
     },
     "esco/dc9a236c-c640-43c3-812f-269403591edb.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fdc9a236c-c640-43c3-812f-269403591edb",
-      "sha256": "5bb8b61ce0cd79f23da210c5027c66d0f35c6ec8c94d7752e78b971fa087b8cf"
+      "sha256": "afcd2d952e32df62a364553be75254198f88b1e23ce1e08940ec10dc21954ad1"
     },
     "esco/ddc3119d-1d6e-4324-9125-a3380d299ac5.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fddc3119d-1d6e-4324-9125-a3380d299ac5",
-      "sha256": "d194edce5e7bd1566540cd3bfec81da9aecb85fcc728f9f57d2febafdc9fe5b9"
+      "sha256": "be64f61fae9e2e9bd599256edfc7104c460740e38e180130649755da5a696d2d"
     },
     "esco/de03f4fd-c147-4477-a048-7109e5ba2d6f.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fde03f4fd-c147-4477-a048-7109e5ba2d6f",
-      "sha256": "8d1a2a43abec00480eff8b9cc5e640c39027c2af9e291095eb029618d19395b7"
+      "sha256": "0241c8b1fececec9492f228ecd70d90e0325fe231f1e2ab03211e44cd88f298b"
     },
     "esco/de07a5bd-f50c-4bf9-a767-48dfdaf8722b.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fde07a5bd-f50c-4bf9-a767-48dfdaf8722b",
@@ -409,79 +409,79 @@
     },
     "esco/e437eba1-3e22-41f2-8703-741e94785cba.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fe437eba1-3e22-41f2-8703-741e94785cba",
-      "sha256": "60f38e4c9da891481d2d2ba4c2a28f1b98ce7f50ed1ffd7a89affcdb47083c93"
+      "sha256": "0226eb5b84df777443b3bc1b71ed40e035f61967ea9a2f087938457ff9d1464a"
     },
     "esco/e49f4158-9d4c-425d-bf32-dfe89b19840a.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fe49f4158-9d4c-425d-bf32-dfe89b19840a",
-      "sha256": "b3a23e661ec2d773b5feb5597e71e4044807816ccdf3fbf843e6214e8c5a0fec"
+      "sha256": "440181e74e339daa0fd509510e9275ec1805cb0b183ff7e4323847e8fc2a7b95"
     },
     "esco/e747e77e-0ea1-4001-8b07-1d11946b5f1b.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fe747e77e-0ea1-4001-8b07-1d11946b5f1b",
-      "sha256": "c9cae2d36774109883c22d8671b4b090b9e070e168682b7767b841d084f76d05"
+      "sha256": "9605366c8905c875f072365736b4558d2d040f2c6e26d4697a6630e4c2b15ff0"
     },
     "esco/e843973c-23dd-416a-8a9c-9e89512542fb.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fe843973c-23dd-416a-8a9c-9e89512542fb",
-      "sha256": "11c86319aedcc4db327939f8a66df3e1777cf3cf169fcdc4fe0c7bb7e7b361ee"
+      "sha256": "abee7e6174d1fa370aafb2bf82fc0eb658e25c743ea5f826c9be33d17b1abb65"
     },
     "esco/e8488824-3865-4d2a-97e9-fe4647d6add3.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fe8488824-3865-4d2a-97e9-fe4647d6add3",
-      "sha256": "473b38a21c52c6f96f518770d7556144581972ba50fd647e2a364609106d87cd"
+      "sha256": "b3898b52601b1a0fc36ef3c8959081eab2f123a66b2f67fa59c8e38f820b51b8"
     },
     "esco/ecc18804-a466-40d9-98b4-fba5cd67dd4b.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fecc18804-a466-40d9-98b4-fba5cd67dd4b",
-      "sha256": "68eb8a67125a96f91127be71c90bb6aa229e38140562042ed1b83790783940c1"
+      "sha256": "e67d8d0a8671b2c3d623874aa6f0ad3905c0cb3b195f7dadb49cde737ca3a66a"
     },
     "esco/efa141df-f382-418f-9121-bd88fd735669.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fefa141df-f382-418f-9121-bd88fd735669",
-      "sha256": "9b7a14aae88f6829c4128c1187b7d39467abdcf1933646f285ec8ef929e6c641"
+      "sha256": "d05eb4dec62513b19e567865ce5584dfc7a1bc814605753df201717fa41bc500"
     },
     "esco/f0ab5d57-4be7-411b-afce-b4a76a142302.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ff0ab5d57-4be7-411b-afce-b4a76a142302",
-      "sha256": "3eebdf5497347d35a4c896c1ec430458986b956487d16a45e1756930a3a356ff"
+      "sha256": "a55883af1a9adadacd5b37dde08aa55f601ec3d7092572ac738ed5cbd751957a"
     },
     "esco/f2d57f41-43b4-4f5b-8100-3df5c21eda50.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ff2d57f41-43b4-4f5b-8100-3df5c21eda50",
-      "sha256": "1658108ce1b980a1ebb5680fe62b09052f48606b310e0b8423e07446ff6e0341"
+      "sha256": "8fe25d8932eb48b65c1fc4f9102cc7100d3c9912c3a3578ca0c8dfe7710be559"
     },
     "esco/f2f2cd3b-6afd-482e-80af-5823250ef0b8.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ff2f2cd3b-6afd-482e-80af-5823250ef0b8",
-      "sha256": "394c75af4b47c369a20c8a1c73a36a9cb3cd1f56bbb6ca6ddf194c48bf7ce58b"
+      "sha256": "3e4e51bd9eaf7f12f333c4120374a1f6e78439bc6ea02b1e12561be6dddc4725"
     },
     "esco/f2f463e5-2382-49cb-8199-e7e043d868df.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ff2f463e5-2382-49cb-8199-e7e043d868df",
-      "sha256": "8bce1dcca6378c48cfe46f832289175c140db02d63efed32d81c2dcb1f7d3812"
+      "sha256": "fb61376b41ed240df685d5ecbf22b7d43322f7a13f6a5842e0ca6430bc14f54a"
     },
     "esco/f3934441-4bff-4076-9945-e6c51a01c467.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ff3934441-4bff-4076-9945-e6c51a01c467",
-      "sha256": "cf8916f5f080326cae651a2ea1071c2acd221809fbcaf301c57b138f899860b7"
+      "sha256": "2883e1db2356b516c3e1c660f52f53f036df1470b781eabb0344b96fdda9e952"
     },
     "esco/f683ae1d-cb7c-4aa1-b9fe-205e1bd23535.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ff683ae1d-cb7c-4aa1-b9fe-205e1bd23535",
-      "sha256": "dd38c19de5b7f20a97f0fa71a411fa9abf2af76f32d59a09c232ea9dcc82682e"
+      "sha256": "b6962b5884731117edfe0171386e4090b62f8de602ddae54a07182b3a673b2a7"
     },
     "esco/f7464f30-662b-4177-85a0-3df9693e9e58.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ff7464f30-662b-4177-85a0-3df9693e9e58",
-      "sha256": "4e22beace66a25dd01ca8ebdf9ff67bd03a8a2b921a5a9fd4910eb8d270727b1"
+      "sha256": "4df757e78d119b8fe94576356e142da1f3197c9aa018ac01f82a13c297b2162e"
     },
     "esco/f8e3425c-fe44-4ffb-bafe-0e20d91dadf4.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ff8e3425c-fe44-4ffb-bafe-0e20d91dadf4",
-      "sha256": "3b2da59bc1c0c6c616b439a6c4aef6af430ec956c8a503cabcbfbb66fa412f4b"
+      "sha256": "4bebd6299ed90e25dedb51c70180b407f814947bae535230d19fcce5d561ebf1"
     },
     "esco/fb3bc9b5-2297-4bba-85b1-60f696a92db8.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ffb3bc9b5-2297-4bba-85b1-60f696a92db8",
-      "sha256": "30a0fb31c8542881928e248109e8ddbd15a87314853f1d5f86c461a67ce15642"
+      "sha256": "23dc204a76394898bf823fd98342d199119b7a81464123c83dbce2e98822cd69"
     },
     "esco/fcb2b5f4-3a64-42f2-987a-073bea986104.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ffcb2b5f4-3a64-42f2-987a-073bea986104",
-      "sha256": "428ea3481079f9c8f0a375d4f96a97f2cd211050a54e9206bb76d30a95941039"
+      "sha256": "6d03366c0913422dfc4f203c30821615c43ac2a64f2323bbc61a9422ca587bef"
     },
     "esco/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Ffecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
-      "sha256": "c31d2e97a7c1fde6f4937764eef61577f8992915d411d9ebf3347e99be254fc1"
+      "sha256": "bb54ef448f2a94bddf9b7c4385fce912a8540cfe47b72da936b72e2ec1135c39"
     },
     "esco/ff939984-b1a6-4d57-88bd-e453262433c4.json": {
       "url": "https://ec.europa.eu/esco/api/resource/skill?uri=http%3A%2F%2Fdata.europa.eu%2Fesco%2Fskill%2Fff939984-b1a6-4d57-88bd-e453262433c4",
-      "sha256": "39d7a8a28937cacd6d603f3f19492ef908764abfcbbde9f57443de3b6a3af8ad"
+      "sha256": "b2fe36ce2bbc8a9acd8eaf729256b7dd11662f16753a2b26157b5147b1823cda"
     }
   },
   "quality": {
@@ -494,5 +494,6 @@
     "esco": 113
   },
   "checked": "2026-12-30T19:30:51.121145+00:00",
-  "seconds": 2.9
+  "seconds": 2.9,
+  "note": "ESCO API refreshed 30 Dec 2026; volatile payload hashes changed. 113 URIs and all four preferred labels checked against original export. Other source hashes unchanged."
 }
